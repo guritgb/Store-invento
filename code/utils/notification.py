@@ -3,7 +3,7 @@ import time
 from twilio.rest import Client
 from dotenv import load_dotenv
 
-# Load environment variables from .env
+# Load environment variables from .env (works locally, Render uses env vars directly)
 load_dotenv()
 
 # Read Twilio credentials from environment variables

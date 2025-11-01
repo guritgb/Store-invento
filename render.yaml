@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: streamlit-inventory-app
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run code/app_streamlit_inventory.py --server.port $PORT --server.headless true
+    envVars:
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_NUMBER
+        sync: false
+      - key: RECEIVER_NUMBER
+        sync: false
+
